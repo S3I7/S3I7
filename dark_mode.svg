@@ -15,10 +15,10 @@
   </style>
   <defs>
     <clipPath id="ascii-clip">
-      <rect x="20" y="20" width="492" height="458"/>
+      <rect x="20" y="20" width="492" height="458" />
     </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="979" height="497" rx="10" class="bg"/>
+  <rect x="0.5" y="0.5" width="979" height="497" rx="10" class="bg" />
   <g clip-path="url(#ascii-clip)">
     <g id="ascii" transform="translate(28, 66) scale(0.635, 1.01)">
 <text x="0" y="12.0" class="braille" xml:space="preserve">⠰⡈⡂⠢⡂⡢⢂⢂⡂⣂⡂⣂⠢⡂⡢⡂⢆⠔⡐⡐⡐⢔⢐⠢⠁⠁⠀⠀⠀⠁⠂⠑⠐⠐⠠⠀⠄⠠⠀⡀⢀</text>
@@ -53,7 +53,7 @@
   </g>
   <g id="panel">
 <text x="532" y="48.0" class="title" xml:space="preserve">s3i7@github</text>
-<line x1="532" y1="58.0" x2="902" y2="58.0" class="rule"/>
+<line x1="532" y1="58.0" x2="902" y2="58.0" class="rule" />
 <text x="532" y="80.0" class="info" xml:space="preserve"><tspan class="key">Name: </tspan><tspan class="dots">.......................... </tspan><tspan class="val">Arrsath Sheriff J</tspan></text>
 <text x="532" y="99.6" class="info" xml:space="preserve"><tspan class="key">Role: </tspan><tspan class="dots">.................. </tspan><tspan class="val">Java Full Stack / Backend</tspan></text>
 <text x="532" y="119.2" class="info" xml:space="preserve"><tspan class="key">Location: </tspan><tspan class="dots">......................... </tspan><tspan class="val">Chennai, India</tspan></text>
@@ -69,8 +69,8 @@
 <text x="532" y="349.2" class="info" xml:space="preserve"><tspan class="key">Email: </tspan><tspan class="dots">................ </tspan><tspan class="val">arrsathsheriff37@gmail.com</tspan></text>
 <text x="532" y="368.8" class="info" xml:space="preserve"><tspan class="key">LinkedIn: </tspan><tspan class="dots">................... </tspan><tspan class="val">in/arrsath-sheriff-j</tspan></text>
 <text x="532" y="402.4" class="section" xml:space="preserve">— GitHub Stats</text>
-<text x="532" y="422.0" class="info" xml:space="preserve"><tspan class="key">Repos: </tspan><tspan class="dots" id="repos_dots">.. </tspan><tspan class="val" id="repos_val">14</tspan><tspan class="muted" id="contrib_val"> (Contrib: 0)</tspan><tspan class="muted"> | </tspan><tspan class="key">Stars: </tspan><tspan class="dots" id="stars_dots">............. </tspan><tspan class="val" id="stars_val">1</tspan></text>
-<text x="532" y="441.6" class="info" xml:space="preserve"><tspan class="key">Commits: </tspan><tspan class="dots" id="commits_dots">.............. </tspan><tspan class="val" id="commits_val">36</tspan><tspan class="muted"> | </tspan><tspan class="key">Followers: </tspan><tspan class="dots" id="followers_dots">........ </tspan><tspan class="val" id="followers_val">0</tspan></text>
-<text x="532" y="461.2" class="info" xml:space="preserve"><tspan class="key">Lines of Code: </tspan><tspan class="val" id="loc_net">39,915</tspan><tspan class="muted"> ( </tspan><tspan class="add" id="loc_add">40,654++</tspan><tspan class="muted">, </tspan><tspan class="del" id="loc_del">739--</tspan><tspan class="muted"> )</tspan></text>
+<text x="532" y="422.0" class="info" xml:space="preserve"><tspan class="key">Repos: </tspan><tspan class="dots" id="repos_dots">.. </tspan><tspan class="val" id="repos_val">15</tspan><tspan class="muted" id="contrib_val"> (Contrib: 0)</tspan><tspan class="muted"> | </tspan><tspan class="key">Stars: </tspan><tspan class="dots" id="stars_dots">............. </tspan><tspan class="val" id="stars_val">1</tspan></text>
+<text x="532" y="441.6" class="info" xml:space="preserve"><tspan class="key">Commits: </tspan><tspan class="dots" id="commits_dots">.............. </tspan><tspan class="val" id="commits_val">37</tspan><tspan class="muted"> | </tspan><tspan class="key">Followers: </tspan><tspan class="dots" id="followers_dots">........ </tspan><tspan class="val" id="followers_val">0</tspan></text>
+<text x="532" y="461.2" class="info" xml:space="preserve"><tspan class="key">Lines of Code: </tspan><tspan class="val" id="loc_net">40,362</tspan><tspan class="muted"> ( </tspan><tspan class="add" id="loc_add">41,101++</tspan><tspan class="muted">, </tspan><tspan class="del" id="loc_del">739--</tspan><tspan class="muted"> )</tspan></text>
   </g>
 </svg>
