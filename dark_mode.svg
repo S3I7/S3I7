@@ -6,7 +6,7 @@
     .section { fill: #58a6ff; font-size: 12.5px; font-weight: 700; }
     .rule    { stroke: #30363d; stroke-width: 1; }
     .info    { font-size: 12.2px; }
-    .key     { fill: #ffa657; font-weight: 600; }
+    .key     { fill: #ff3ca6; font-weight: 600; }
     .dots    { fill: #484f58; }
     .val     { fill: #e6edf3; }
     .muted   { fill: #8b949e; }
